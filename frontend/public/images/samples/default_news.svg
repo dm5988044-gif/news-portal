@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Default News Article">
+  <rect width="800" height="450" fill="#0B2545"/>
+  <rect x="48" y="100" width="704" height="240" rx="8" fill="#13315C" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2"/>
+  <rect x="88" y="140" width="220" height="160" rx="6" fill="#C8102E"/>
+  <rect x="340" y="150" width="370" height="24" rx="4" fill="#FFFFFF"/>
+  <rect x="340" y="195" width="320" height="16" rx="4" fill="#B0C4DE"/>
+  <rect x="340" y="225" width="350" height="16" rx="4" fill="#B0C4DE"/>
+  <rect x="340" y="255" width="260" height="16" rx="4" fill="#B0C4DE"/>
+  <rect x="0" y="390" width="800" height="60" fill="#C8102E"/>
+  <text x="48" y="64" fill="#FFFFFF" font-family="Georgia, serif" font-size="24" font-weight="bold" letter-spacing="2">THE DAILY CHRONICLE</text>
+  <text x="48" y="428" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="bold">VERIFIED JOURNALISM — ONLINE NEWS PORTAL</text>
+</svg>

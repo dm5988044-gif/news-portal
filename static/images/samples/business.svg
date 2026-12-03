@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Business News">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="100%" stop-color="#274C77"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g fill="#FFFFFF" opacity="0.85">
+    <rect x="230" y="250" width="45" height="90" rx="4"/>
+    <rect x="305" y="210" width="45" height="130" rx="4"/>
+    <rect x="380" y="175" width="45" height="165" rx="4"/>
+    <rect x="455" y="140" width="45" height="200" rx="4"/>
+    <rect x="530" y="110" width="45" height="230" rx="4"/>
+  </g>
+  <polyline points="235,235 320,195 400,165 475,125 565,95" fill="none" stroke="#C8102E" stroke-width="6"/>
+  <rect x="0" y="390" width="800" height="60" fill="#C8102E"/>
+  <text x="48" y="64" fill="#FFFFFF" font-family="Georgia, serif" font-size="24" font-weight="bold" letter-spacing="2">BUSINESS &amp; ECONOMY</text>
+  <text x="48" y="428" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="bold">DAILY CHRONICLE — MARKETS &amp; ENTERPRISE</text>
+</svg>

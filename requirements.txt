@@ -1,0 +1,9 @@
+# Online News Portal — Java + SQLite Runtime Requirements
+# (All required libraries are pre-bundled in lib/sqlite-jdbc.jar)
+
+Java JDK >= 17 (Tested with JDK 26)
+org.xerial:sqlite-jdbc == 3.36.0.3   # Included in lib/sqlite-jdbc.jar
+
+# Frontend CDN Libraries (loaded in frontend/base.html):
+Bootstrap == 5.3.3
+Bootstrap Icons == 1.11.3

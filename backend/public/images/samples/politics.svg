@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="National Politics News">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="100%" stop-color="#13315C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect x="0" y="390" width="800" height="60" fill="#C8102E"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.9">
+    <path d="M220 330 L580 330 M240 310 L560 310"/>
+    <rect x="270" y="210" width="20" height="100"/>
+    <rect x="330" y="210" width="20" height="100"/>
+    <rect x="390" y="210" width="20" height="100"/>
+    <rect x="450" y="210" width="20" height="100"/>
+    <rect x="510" y="210" width="20" height="100"/>
+    <polygon points="240,210 400,130 560,210"/>
+    <circle cx="400" cy="110" r="14"/>
+  </g>
+  <text x="48" y="64" fill="#FFFFFF" font-family="Georgia, serif" font-size="24" font-weight="bold" letter-spacing="2">NATIONAL &amp; POLICY DESK</text>
+  <text x="48" y="428" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="bold">DAILY CHRONICLE — PARLIAMENT &amp; GOVERNANCE</text>
+</svg>

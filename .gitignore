@@ -1,0 +1,7 @@
+bin/
+*.class
+database/*.db
+node_modules/
+.env
+**/uploads/*
+!**/uploads/.gitkeep
